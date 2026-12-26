@@ -1,7 +1,6 @@
 ## Hi there 👋
 
-<!-
-**fazlielesa-dev/fazlielesa-dev** # Hi there, I'm Romina! 👋✨
+ I'm Romina! 👋✨
 
 ### 💻 Developer | Creative Thinker | Technology Enthusiast
 
@@ -59,5 +58,3 @@ I'm always interested in exchanging ideas, collaborating on innovative projects,
 
 ⭐ Thanks for visiting my GitHub profile!
 
-
--->
